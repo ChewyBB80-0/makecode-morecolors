@@ -1,0 +1,17 @@
+{
+  "name": "morecolors",
+  "version": "0.0.1",
+  "description": "Custom color palette for MakeCode Arcade",
+  "scripts": {
+    "build": "pxt build",
+    "clean": "pxt clean",
+    "test": "pxt test"
+  },
+  "dependencies": {},
+  "assetDependencies": {
+    "target-arcade": "github:Microsoft/pxt-arcade#master"
+  },
+  "repoInfo": {
+    "branch": "main"
+  }
+}
