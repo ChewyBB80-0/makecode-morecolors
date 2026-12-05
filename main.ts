@@ -53,6 +53,60 @@ namespace MoreColors {
     /** Maroon (dark red) */
     export const MAROON = 0x800000;
 
+    /** Neon purple (medium orchid) */
+    export const NEON_PURPLE = 0x9932CC;
+
+    /** Bright orange */
+    export const BRIGHT_ORANGE = 0xFF8C00;
+
+    /** Electric blue */
+    export const ELECTRIC_BLUE = 0x00BFFF;
+
+    /** Hot pink */
+    export const HOT_PINK = 0xFF69B4;
+
+    /** Dark cyan */
+    export const DARK_CYAN = 0x008B8B;
+
+    /** Amber */
+    export const AMBER = 0xFFBF00;
+
+    /** Teal (darker) */
+    export const DARK_TEAL = 0x006D6D;
+
+    /** Crimson */
+    export const CRIMSON = 0xDC143C;
+
+    /** Turquoise */
+    export const TURQUOISE = 0x40E0D0;
+
+    /** Slate gray */
+    export const SLATE_GRAY = 0x708090;
+
+    /** Silver */
+    export const SILVER = 0xC0C0C0;
+
+    /** Ivory */
+    export const IVORY =  0xFFF8F0;
+
+    /** Lavender */
+    export const LAVENDER = 0xE6E6FA;
+
+    /** Salmon */
+    export const SALMON = 0xFA8072;
+
+    /** Plum */
+    export const PLUM = 0xDDA0DD;
+
+    /** Indigo */
+    export const INDIGO = 0x4B0082;
+
+    /** Chartreuse */
+    export const CHARTREUSE = 0x7FFF00;
+
+    /** Periwinkle */
+    export const PERIWINKLE = 0xCCCCFF;
+
     // -----------------------------------------------------------------
     // Hex colors: type any 24-bit color as a string.
     // -----------------------------------------------------------------
